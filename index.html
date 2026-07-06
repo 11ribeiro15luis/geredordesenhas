@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gerador de Senhas</title>
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <main class="container">
+
+        <div class="card">
+
+            <div class="header">
+
+                <div class="icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <h1>Gerador de Senhas</h1>
+
+                <p>
+                    Crie senhas fortes, seguras e totalmente aleatórias.
+                </p>
+
+            </div>
+
+            <!-- SENHA -->
+
+            <div class="password-box">
+
+                <input
+                    type="text"
+                    id="password"
+                    readonly
+                    placeholder="Clique em Gerar Senha">
+
+                <button id="copyBtn" title="Copiar senha">
+
+                    <i class="fa-regular fa-copy"></i>
+
+                </button>
+
+            </div>
+
+            <!-- TAMANHO -->
+
+            <div class="option">
+
+                <div class="option-top">
+
+                    <label for="length">
+                        Comprimento
+                    </label>
+
+                    <span id="lengthValue">
+                        16
+                    </span>
+
+                </div>
+
+                <input
+                    type="range"
+                    id="length"
+                    min="6"
+                    max="40"
+                    value="16">
+
+            </div>
+
+            <!-- OPÇÕES -->
+
+            <div class="options">
+
+                <label class="checkbox">
+
+                    <input
+                        type="checkbox"
+                        id="uppercase"
+                        checked>
+
+                    <span>Letras Maiúsculas</span>
+
+                </label>
+
+                <label class="checkbox">
+
+                    <input
+                        type="checkbox"
+                        id="lowercase"
+                        checked>
+
+                    <span>Letras Minúsculas</span>
+
+                </label>
+
+                <label class="checkbox">
+
+                    <input
+                        type="checkbox"
+                        id="numbers"
+                        checked>
+
+                    <span>Números</span>
+
+                </label>
+
+                <label class="checkbox">
+
+                    <input
+                        type="checkbox"
+                        id="symbols"
+                        checked>
+
+                    <span>Caracteres Especiais</span>
+
+                </label>
+
+            </div>
+
+            <!-- BOTÃO -->
+
+            <button id="generateBtn">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                Gerar Senha
+
+            </button>
+
+            <!-- FORÇA -->
+
+            <div class="strength">
+
+                <div class="strength-header">
+
+                    <span>Força da Senha</span>
+
+                    <span id="strengthText">
+
+                        Média
+
+                    </span>
+
+                </div>
+
+                <div class="strength-bar">
+
+                    <div
+                        class="strength-fill"
+                        id="strengthFill">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ESTATÍSTICAS -->
+
+            <div class="stats">
+
+                <div class="stat">
+
+                    <span class="label">
+                        Entropia
+                    </span>
+
+                    <span id="entropy">
+
+                        0 bits
+
+                    </span>
+
+                </div>
+
+                <div class="stat">
+
+                    <span class="label">
+                        Tempo estimado para quebra
+                    </span>
+
+                    <span id="crackTime">
+
+                        --
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="main.js"></script>
+
+</body>
+</html>

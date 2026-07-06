@@ -1,0 +1,454 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#0f172a;
+    color:#fff;
+
+    overflow-x:hidden;
+}
+
+/* ==========================
+   FUNDO
+========================== */
+
+.background{
+
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(circle at top left,#2563eb33,transparent 35%),
+    radial-gradient(circle at bottom right,#06b6d433,transparent 35%),
+    #0f172a;
+
+    z-index:-1;
+
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+
+}
+
+.card{
+
+    width:100%;
+    max-width:520px;
+
+    background:#1e293b;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:35px;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.45);
+
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.header{
+
+    text-align:center;
+    margin-bottom:35px;
+
+}
+
+.icon{
+
+    width:75px;
+    height:75px;
+
+    margin:auto;
+    margin-bottom:18px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#2563eb;
+
+    font-size:30px;
+
+    box-shadow:0 0 30px rgba(37,99,235,.45);
+
+}
+
+.header h1{
+
+    font-size:30px;
+    margin-bottom:8px;
+    font-weight:600;
+
+}
+
+.header p{
+
+    color:#94a3b8;
+    font-size:15px;
+
+}
+
+/* ==========================
+   SENHA
+========================== */
+
+.password-box{
+
+    display:flex;
+    gap:12px;
+
+    margin-bottom:28px;
+
+}
+
+.password-box input{
+
+    flex:1;
+
+    height:60px;
+
+    border:none;
+    outline:none;
+
+    border-radius:14px;
+
+    background:#334155;
+
+    color:#fff;
+
+    font-size:18px;
+    font-weight:500;
+
+    padding:0 18px;
+
+}
+
+.password-box input::placeholder{
+
+    color:#94a3b8;
+
+}
+
+.password-box button{
+
+    width:60px;
+    height:60px;
+
+    border:none;
+    border-radius:14px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.password-box button:hover{
+
+    background:#1d4ed8;
+    transform:scale(1.05);
+
+}
+
+/* ==========================
+   SLIDER
+========================== */
+
+.option{
+
+    margin-bottom:28px;
+
+}
+
+.option-top{
+
+    display:flex;
+    justify-content:space-between;
+
+    margin-bottom:10px;
+
+    color:#e2e8f0;
+
+}
+
+.option input{
+
+    width:100%;
+
+}
+
+input[type=range]{
+
+    appearance:none;
+    height:7px;
+
+    background:#334155;
+
+    border-radius:20px;
+
+}
+
+input[type=range]::-webkit-slider-thumb{
+
+    appearance:none;
+
+    width:20px;
+    height:20px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    cursor:pointer;
+
+}
+
+/* ==========================
+   CHECKBOXES
+========================== */
+
+.options{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:16px;
+
+    margin-bottom:30px;
+
+}
+
+.checkbox{
+
+    display:flex;
+    align-items:center;
+
+    gap:12px;
+
+    font-size:15px;
+
+    color:#e2e8f0;
+
+}
+
+.checkbox input{
+
+    width:18px;
+    height:18px;
+
+    accent-color:#2563eb;
+
+}
+
+/* ==========================
+   BOTÃO
+========================== */
+
+#generateBtn{
+
+    width:100%;
+    height:58px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:17px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    margin-bottom:30px;
+
+}
+
+#generateBtn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(37,99,235,.35);
+
+}
+
+#generateBtn i{
+
+    margin-right:10px;
+
+}
+
+/* ==========================
+   FORÇA
+========================== */
+
+.strength{
+
+    margin-bottom:30px;
+
+}
+
+.strength-header{
+
+    display:flex;
+    justify-content:space-between;
+
+    margin-bottom:10px;
+
+    color:#e2e8f0;
+
+    font-size:15px;
+
+}
+
+.strength-bar{
+
+    width:100%;
+    height:12px;
+
+    background:#334155;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.strength-fill{
+
+    width:0%;
+
+    height:100%;
+
+    border-radius:20px;
+
+    background:#ef4444;
+
+    transition:.4s;
+
+}
+
+/* ==========================
+   ESTATÍSTICAS
+========================== */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:1fr;
+
+    gap:15px;
+
+}
+
+.stat{
+
+    background:#334155;
+
+    border-radius:14px;
+
+    padding:16px 18px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.label{
+
+    color:#94a3b8;
+    font-size:14px;
+
+}
+
+.stat span:last-child{
+
+    font-weight:600;
+    color:#fff;
+
+}
+
+/* ==========================
+   RESPONSIVO
+========================== */
+
+@media(max-width:600px){
+
+    .container{
+
+        padding:20px;
+
+    }
+
+    .card{
+
+        padding:25px;
+
+    }
+
+    .header h1{
+
+        font-size:24px;
+
+    }
+
+    .password-box input{
+
+        font-size:16px;
+
+    }
+
+}
